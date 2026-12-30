@@ -1,0 +1,6 @@
+{
+  "name": "CRASHERS — Happy New Year 2027",
+  "description": "An interactive, animation-rich New Year 2027 celebration for the CRASHERS friend group with personalised member pages, interactive drinks, dark humour, and surprise chaos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
